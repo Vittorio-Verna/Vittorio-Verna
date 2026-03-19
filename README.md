@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Vittorio Verna 👋
 
-<!--
-**Vittorio-Verna/Vittorio-Verna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Industrial Engineer based in La Pampa, Argentina, transitioning into 
+Data Engineering.
 
-Here are some ideas to get you started:
+I bring a strong foundation in process thinking, systems analysis, 
+and quantitative problem-solving from my engineering background — 
+now applying it to build data solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Currently working with
+- Python · SQL · Power BI
+- Data analysis and automation
+
+## 📚 Currently learning
+- Data Engineering fundamentals
+- Cloud infrastructure (AWS)
+- Docker · Git · dbt
+
+## 🎓 Background
+- Industrial Engineer
+- Data Analysis certification — Mundos E / 
+  Universidad Nacional de Córdoba
+
+## 🌱 What I'm building
+Working on my first data projects — focused on real-world datasets 
+from industrial and financial domains.
+
+## 📫 Let's connect
+- 📍 Santa Rosa, La Pampa, Argentina
+- 💼 Open to Data Engineering opportunities
+
