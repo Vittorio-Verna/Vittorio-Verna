@@ -1,6 +1,6 @@
 # Hi, I'm Vittorio Verna 👋
 
-Industrial Engineer based in La Pampa, Argentina, transitioning into 
+Industrial Engineer based in Argentina, transitioning into 
 Data Engineering.
 
 I bring a strong foundation in process thinking, systems analysis, 
@@ -26,6 +26,6 @@ Working on my first data projects — focused on real-world datasets
 from industrial and financial domains.
 
 ## 📫 Let's connect
-- 📍 Santa Rosa, La Pampa, Argentina
+- 📍 Argentina
 - 💼 Open to Data Engineering opportunities
 
